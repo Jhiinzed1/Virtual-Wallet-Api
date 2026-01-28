@@ -49,8 +49,8 @@ Proyecto ideal para demostrar conocimientos en arquitectura en capas, seguridad 
 ### Pasos
 1.  **Clonar el repositorio**:
     ```bash
-    git clone https://github.com/Jhiinzed1/finanzas.git
-    cd finanzas
+    git clone https://github.com/Jhiinzed1/Virtual-Wallet-Api.git
+    cd Virtual-Wallet-Api
     ```
 
 2.  **Configurar Base de Datos**:
